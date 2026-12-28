@@ -171,6 +171,7 @@ em{font-style:italic;color:var(--gold-2)}
 .hero__corner--br{bottom:0;right:0;border-left:0;border-top:0}
 
 .hero__content{position:relative;z-index:2;margin-bottom:auto;padding-top:12svh}
+@media (max-width:759px){.hero__content{margin-top:auto;margin-bottom:auto;padding-top:5svh}}
 .hero__eyebrow{
   display:flex;align-items:center;gap:.55rem;
   font-family:var(--mono);font-size:.58rem;letter-spacing:.24em;text-transform:uppercase;color:var(--ivory-dim);
