@@ -470,7 +470,7 @@ em{font-style:italic;color:var(--gold-2)}
 @media (min-width:760px) and (max-width:1199px){
   .hero__title{font-size:clamp(3.6rem,8.4vw,6.6rem)}
   .hero__figure{justify-content:flex-end;margin-top:clamp(.6rem,2vh,1.6rem)}
-  .hero__figure img{height:clamp(300px,44svh,560px);margin-right:calc(var(--pad) * -1)}
+  .hero__figure img{height:clamp(240px,min(44svh,100svh - 540px),560px);margin-right:calc(var(--pad) * -1)}
   .hero__content{padding-top:5svh}
   .hero__bottom{margin-top:clamp(1.4rem,4vh,3rem)}
 }
