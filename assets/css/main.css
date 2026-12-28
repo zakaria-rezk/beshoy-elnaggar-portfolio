@@ -418,6 +418,18 @@ em{font-style:italic;color:var(--gold-2)}
 .contact__alt a:hover{color:var(--gold-2);border-color:var(--gold)}
 
 /* ---------- footer ---------- */
+/* ---------- collaborations ---------- */
+.collab{border-top:1px solid var(--line);background:#07070a;padding:clamp(2rem,5.5vh,3.2rem) 0 clamp(1.8rem,4.5vh,2.8rem)}
+.collab__inner{display:flex;flex-direction:column;gap:.9rem}
+.collab__label{font-family:var(--mono);font-size:.55rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.collab__list{display:flex;flex-wrap:wrap;gap:.45rem 1.3rem;font-size:clamp(.8rem,2.5vw,.92rem);color:rgba(214,205,190,.72);letter-spacing:.01em;line-height:1.5}
+.collab__list li{display:flex;align-items:center;gap:.55rem}
+.collab__list li::before{content:"";width:3px;height:3px;border-radius:50%;background:rgba(201,160,106,.65);flex:none}
+@media (min-width:760px){
+  .collab__inner{flex-direction:row;align-items:baseline;justify-content:space-between;gap:2rem}
+  .collab__list{justify-content:flex-end;gap:.5rem 1.6rem}
+}
+
 .foot{border-top:1px solid var(--line);padding:1.6rem 0 2.2rem;background:#060609}
 .foot__inner{display:flex;flex-direction:column;gap:.25rem;font-family:var(--mono);font-size:.55rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
 .foot__name{color:var(--ivory-dim)}
