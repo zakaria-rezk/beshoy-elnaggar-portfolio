@@ -182,6 +182,10 @@ em{font-style:italic;color:var(--gold-2)}
   .hero__figure{justify-content:flex-end;margin-top:clamp(1rem,3vh,2.4rem)}
   .hero__figure img{height:clamp(300px,42svh,470px);filter:drop-shadow(0 34px 60px rgba(0,0,0,.55))}
 }
+@media (min-width:760px) and (max-width:1199px){
+  .hero__title{font-size:clamp(4rem,8.6vw,7rem)}
+  .hero__figure img{height:clamp(260px,34svh,400px);margin-right:0}
+}
 @media (min-width:1200px){
   .hero__figure{position:absolute;right:calc(var(--pad) + .5vw);bottom:0;margin:0;display:block}
   .hero__figure img{height:min(74svh,690px);margin-right:0}
