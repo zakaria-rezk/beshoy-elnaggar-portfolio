@@ -476,3 +476,10 @@ em{font-style:italic;color:var(--gold-2)}
   .hero__figure{position:absolute;right:calc(var(--pad) + .5vw);bottom:0;margin:0;display:block}
   .hero__figure img{height:min(74svh,690px);margin-right:0}
 }
+@media (max-width:759px){
+  /* phones: let the portrait dissolve into the page instead of ending on a hard cut */
+  .hero__figure img{
+    -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 58%,rgba(0,0,0,.78) 76%,rgba(0,0,0,.3) 90%,transparent 100%);
+    mask-image:linear-gradient(to bottom,#000 0%,#000 58%,rgba(0,0,0,.78) 76%,rgba(0,0,0,.3) 90%,transparent 100%);
+  }
+}
