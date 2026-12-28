@@ -319,6 +319,7 @@
       card.innerHTML =
         '<div class="card__media">' +
           '<div class="card__art"></div>' +
+          (media ? '' : '<span class="card__mark" aria-hidden="true"></span>') +
           (media && !isVideo ? '<img src="' + media + '" alt="" loading="lazy">' : '') +
           (media && isVideo ? '<video src="' + media + '" muted loop playsinline preload="metadata"></video>' : '') +
           '<span class="card__tick card__tick--tl"></span>' +
