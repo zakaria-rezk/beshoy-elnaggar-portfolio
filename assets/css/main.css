@@ -231,15 +231,6 @@ em{font-style:italic;color:var(--gold-2)}
 .hero__tags li::before{content:"";width:3px;height:3px;background:var(--gold);border-radius:50%}
 .hero__tc{color:rgba(143,136,125,.6);font-variant-numeric:tabular-nums}
 .hero__tc{color:rgba(214,205,190,.78);text-shadow:0 1px 12px rgba(0,0,0,.7)}
-@media (min-width:760px) and (max-width:1199px){
-  .hero__title{font-size:clamp(3.6rem,8.4vw,6.6rem)}
-  .hero__figure img{height:clamp(240px,32svh,380px);margin-right:0}
-}
-@media (min-width:1200px){
-  .hero__title{font-size:clamp(8rem,15vw,13.5rem)}
-  .hero__figure{position:absolute;right:calc(var(--pad) + .5vw);bottom:0;margin:0;display:block}
-  .hero__figure img{height:min(74svh,690px);margin-right:0}
-}
 
 /* ---------- statement ---------- */
 .statement{position:relative;padding:clamp(5rem,14vh,9rem) 0 0;background:linear-gradient(#07070a,#0a0a0e)}
@@ -473,3 +464,15 @@ em{font-style:italic;color:var(--gold-2)}
 .no-js .loader{display:none}
 .no-js .reveal{opacity:1;transform:none}
 .no-js .word{transform:none}
+
+/* ---------- hero portrait composition ----------
+   kept last so it wins over the earlier desktop title rule */
+@media (min-width:760px) and (max-width:1199px){
+  .hero__title{font-size:clamp(3.6rem,8.4vw,6.6rem)}
+  .hero__figure img{height:clamp(240px,32svh,380px);margin-right:0}
+}
+@media (min-width:1200px){
+  .hero__title{font-size:clamp(8rem,15vw,13.5rem)}
+  .hero__figure{position:absolute;right:calc(var(--pad) + .5vw);bottom:0;margin:0;display:block}
+  .hero__figure img{height:min(74svh,690px);margin-right:0}
+}
