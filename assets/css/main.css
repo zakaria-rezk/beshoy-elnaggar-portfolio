@@ -469,7 +469,8 @@ em{font-style:italic;color:var(--gold-2)}
    kept last so it wins over the earlier desktop title rule */
 @media (min-width:760px) and (max-width:1199px){
   .hero__title{font-size:clamp(3.6rem,8.4vw,6.6rem)}
-  .hero__figure img{height:clamp(240px,32svh,380px);margin-right:0}
+  .hero__figure{justify-content:flex-end}
+  .hero__figure img{height:clamp(300px,46svh,560px);margin-right:calc(var(--pad) * -1)}
 }
 @media (min-width:1200px){
   .hero__title{font-size:clamp(8rem,15vw,13.5rem)}
